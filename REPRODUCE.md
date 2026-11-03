@@ -1,0 +1,1 @@
+Built by Lexifina's mkcaselaw scripts: fetch.py reads the Constitutional Court's WordPress REST API (ustavensud.mk/wp-json/wp/v2/posts, categories Одлуки, Решенија and Издвоени мислења); build.py writes one file and one commit per decision in session-date order and leaves out protected cases.

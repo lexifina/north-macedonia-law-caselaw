@@ -1,0 +1,11 @@
+{
+  "path": "north-macedonia/national/caselaw",
+  "name": "North Macedonia: case law",
+  "language": "mk",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "mk/national/caselaw",
+  "coverage": "7,817 decisions and rulings of the Constitutional Court, one file and one commit each, dated the session day",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
